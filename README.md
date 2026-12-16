@@ -9,5 +9,9 @@
    - Deploy command: `pip install uv && uv run pywrangler deploy`
 4. دکمهٔ Deploy را بزنید.
 
+## نکته
+ترجمه با Workers AI انجام می‌شود (سهمیهٔ رایگان روزانه دارد).
+اگر نرخ تومان نیامد، در تنظیمات Worker متغیر `USD_TOMAN` را با نرخ دلار (عدد) بسازید.
+
 ## اجرای محلی
 `uv run pywrangler dev`
